@@ -1,0 +1,21 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Dataset and converted data
+DIOME/
+DIOME_Nifti/
+*.nrrd
+
+# Model checkpoints / large artifacts
+*.pth
+*.pt
+*.ckpt
+
+# IDE / OS
+.vscode/
+.DS_Store
+Thumbs.db
